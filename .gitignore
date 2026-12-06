@@ -1,0 +1,11 @@
+# Local learner data and secrets
+/private/
+/data/
+/backups/
+/exports/
+/recordings/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
